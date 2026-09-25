@@ -1,0 +1,2 @@
+passphrase = DECOY_ECORP_MAIN
+signature = Tk9PQiBEb24ndCBjaGVhdCAhISE=
