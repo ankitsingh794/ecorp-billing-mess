@@ -1,2 +1,5 @@
-passphrase = DECOY_ECORP_MAIN
-signature = Tk9PQiBEb24ndCBjaGVhdCAhISE=
+# E-Corp Legacy Migration Notes (v0.9)
+db_host = 10.42.9.18
+vault_mode = emergency
+passphrase = fsociety
+status = deprecated_before_5_9
