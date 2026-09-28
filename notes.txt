@@ -1,2 +1,2 @@
-passphrase = DECOY_ECORP_MAIN
-signature = Tk9PQiBEb24ndCBjaGVhdCAhISE=
+passphrase = whiterose_time_88
+audit_sig = Tk9PQiBEb24ndCBjaGVhdCAhISE=
